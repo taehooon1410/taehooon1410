@@ -1,0 +1,2171 @@
+{
+ "summary": {
+  "board": "hw/main/main.kicad_pcb",
+  "errors": 0,
+  "warnings": 248,
+  "unconnected": 8,
+  "by_type": {
+   "silk_overlap (warning)": 55,
+   "silk_over_copper (warning)": 45,
+   "lib_footprint_issues (warning)": 106,
+   "silk_edge_clearance (warning)": 42
+  }
+ },
+ "violations": [
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(25.7627 mm, 6.5225 mm): Line on F.Silkscreen",
+    "@(26.0000 mm, 6.5700 mm): Reference 'R14'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(17.2700 mm, 3.9300 mm): Line on F.Silkscreen",
+    "@(26.0000 mm, 4.5700 mm): Reference 'R13'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(24.9500 mm, 3.9300 mm): Line on F.Silkscreen",
+    "@(26.0000 mm, 4.5700 mm): Reference 'R13'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(16.5700 mm, 41.0000 mm): Reference 'R7'",
+    "@(12.0000 mm, 39.8000 mm): Circle on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(23.3450 mm, 40.1270 mm): Reference 'D10'",
+    "@(22.0000 mm, 38.6000 mm): Reference 'U2'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(26.2500 mm, 42.2100 mm): Line on F.Silkscreen",
+    "@(26.5700 mm, 39.4300 mm): Reference 'C2'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(27.0000 mm, 20.5700 mm): Reference 'R24'",
+    "@(28.5700 mm, 22.0000 mm): Reference 'C15'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(26.7627 mm, 22.5225 mm): Line on F.Silkscreen",
+    "@(27.0000 mm, 22.6000 mm): Reference 'D8'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(16.7627 mm, 31.5225 mm): Line on F.Silkscreen",
+    "@(17.0000 mm, 31.5700 mm): Reference 'R9'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(23.0000 mm, 26.5700 mm): Reference 'C17'",
+    "@(22.7627 mm, 26.5225 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 28.3000 mm): PCB Text 'CHG' on F.Silkscreen",
+    "@(35.3500 mm, 27.7400 mm): Reference 'R21'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 28.3000 mm): PCB Text 'CHG' on F.Silkscreen",
+    "@(36.0000 mm, 28.5700 mm): Reference 'D2'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 28.3000 mm): PCB Text 'CHG' on F.Silkscreen",
+    "@(36.2575 mm, 27.9773 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 35.6000 mm): Reference 'U1'",
+    "@(32.7627 mm, 35.5225 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 22.5700 mm): Reference 'R23'",
+    "@(32.8594 mm, 22.5100 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(53.0000 mm, 5.3500 mm): Reference 'R16'",
+    "@(53.7300 mm, 4.5600 mm): Reference 'D5'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(53.0000 mm, 5.3500 mm): Reference 'R16'",
+    "@(54.8500 mm, 7.0000 mm): Reference 'R17'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(71.7500 mm, 22.7500 mm): Line on F.Silkscreen",
+    "@(73.0000 mm, 23.2500 mm): Reference 'SW6'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(74.7000 mm, 22.3000 mm): Line on F.Silkscreen",
+    "@(73.0000 mm, 23.2500 mm): Reference 'SW6'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(86.3700 mm, 42.5900 mm): Reference 'R36'",
+    "@(85.3500 mm, 42.0000 mm): Reference 'R35'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(86.2000 mm, 40.3000 mm): Line on F.Silkscreen",
+    "@(84.7000 mm, 40.3700 mm): Reference 'R34'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(84.7000 mm, 40.3700 mm): Reference 'R34'",
+    "@(83.2500 mm, 40.7500 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(84.4627 mm, 42.3225 mm): Line on F.Silkscreen",
+    "@(85.3500 mm, 42.0000 mm): Reference 'R35'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(71.3000 mm, 22.3000 mm): Line on F.Silkscreen",
+    "@(73.0000 mm, 23.2500 mm): Reference 'SW6'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(73.0000 mm, 30.2500 mm): Reference 'SW3'",
+    "@(71.3000 mm, 29.3000 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(73.0000 mm, 30.2500 mm): Reference 'SW3'",
+    "@(71.7500 mm, 29.7500 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(73.0000 mm, 30.2500 mm): Reference 'SW3'",
+    "@(74.7000 mm, 29.3000 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(65.8594 mm, 14.5100 mm): Line on F.Silkscreen",
+    "@(66.0000 mm, 15.0000 mm): Reference 'U11'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(68.0000 mm, 6.5700 mm): Reference 'R18'",
+    "@(69.5700 mm, 8.0000 mm): Reference 'C12'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(39.7500 mm, 28.5600 mm): Line on F.Silkscreen",
+    "@(39.4000 mm, 28.3000 mm): PCB Text 'FULL' on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(39.7500 mm, 28.5600 mm): Line on F.Silkscreen",
+    "@(39.2500 mm, 28.1400 mm): Reference 'D3'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(39.7500 mm, 28.5600 mm): Line on F.Silkscreen",
+    "@(39.4000 mm, 28.3000 mm): PCB Text 'FULL' on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(39.7500 mm, 28.5600 mm): Line on F.Silkscreen",
+    "@(39.2500 mm, 28.1400 mm): Reference 'D3'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 28.5700 mm): Reference 'D2'",
+    "@(35.3500 mm, 27.7400 mm): Reference 'R21'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(34.5150 mm, 30.7350 mm): Line on F.Silkscreen",
+    "@(36.0000 mm, 30.5700 mm): Reference 'R4'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 28.5700 mm): Reference 'D2'",
+    "@(36.2575 mm, 27.9773 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(22.7627 mm, 24.5225 mm): Line on F.Silkscreen",
+    "@(23.0000 mm, 24.5700 mm): Reference 'R26'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(39.4000 mm, 28.3000 mm): PCB Text 'FULL' on F.Silkscreen",
+    "@(39.2500 mm, 28.1400 mm): Reference 'D3'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(39.4000 mm, 28.3000 mm): PCB Text 'FULL' on F.Silkscreen",
+    "@(41.0000 mm, 30.0000 mm): Reference 'D13'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(41.8500 mm, 33.5100 mm): Line on F.Silkscreen",
+    "@(43.5000 mm, 33.0700 mm): Reference 'R1'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(41.8500 mm, 33.5100 mm): Line on F.Silkscreen",
+    "@(44.6000 mm, 33.0000 mm): Reference 'U5'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(45.1500 mm, 33.5100 mm): Line on F.Silkscreen",
+    "@(44.6000 mm, 33.0000 mm): Reference 'U5'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(43.5000 mm, 33.0700 mm): Reference 'R1'",
+    "@(44.6000 mm, 33.0000 mm): Reference 'U5'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(50.2500 mm, 21.0000 mm): Reference 'R29'",
+    "@(48.5700 mm, 20.0000 mm): Reference 'R28'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(39.6400 mm, 24.0000 mm): Line on F.Silkscreen",
+    "@(39.7500 mm, 24.6000 mm): Reference 'Q6'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(52.0000 mm, 22.6000 mm): Reference 'Q7'",
+    "@(53.2500 mm, 23.0000 mm): Reference 'D11'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(62.0000 mm, 33.5700 mm): Reference 'R31'",
+    "@(61.7627 mm, 33.5225 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(61.7627 mm, 35.5225 mm): Line on F.Silkscreen",
+    "@(-1.1625 mm, -1.5100 mm): Polygon on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(57.0000 mm, 38.0600 mm): Line on F.Silkscreen",
+    "@(57.0000 mm, 38.5000 mm): Reference 'D4'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(57.0000 mm, 38.5000 mm): Reference 'D4'",
+    "@(57.0000 mm, 38.0600 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(63.5700 mm, 39.0400 mm): Line on F.Silkscreen",
+    "@(63.1400 mm, 38.5100 mm): Reference 'D12'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(63.5700 mm, 39.0400 mm): Line on F.Silkscreen",
+    "@(63.1400 mm, 38.5100 mm): Reference 'D12'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(13.0000 mm, 16.3000 mm): PCB Text '5SCK 6MOSI 7MISO 8GD2' on B.Silkscreen",
+    "@(11.7300 mm, 15.2700 mm): Reference 'U6'"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(10.6000 mm, 18.3000 mm): PCB Text 'RSTO' on B.Silkscreen",
+    "@(9.3300 mm, 29.7300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_overlap",
+   "description": "Silkscreen overlap",
+   "severity": "warning",
+   "items": [
+    "@(13.0000 mm, 15.2000 mm): PCB Text 'CC1101: 1GND 2VCC 3GD0 4CSN' on B.Silkscreen",
+    "@(11.7300 mm, 15.2700 mm): Reference 'U6'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(39.4000 mm, 28.3000 mm): PCB Text 'FULL' on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(6.6000 mm, 29.0000 mm): PCB Text 'ON' on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 28.3000 mm): PCB Text 'CHG' on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(61.6700 mm, 2.6000 mm): Reference 'U9'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(35.6400 mm, 13.2300 mm): Reference 'Q5'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(27.0000 mm, 22.6000 mm): Reference 'D8'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(44.6000 mm, 33.0000 mm): Reference 'U5'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(23.0000 mm, 24.5700 mm): Reference 'R26'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(86.3700 mm, 42.5900 mm): Reference 'R36'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(39.7500 mm, 24.6000 mm): Reference 'Q6'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(23.3450 mm, 40.1270 mm): Reference 'D10'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 22.5700 mm): Reference 'R23'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 30.5700 mm): Reference 'R4'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(36.0700 mm, 39.0000 mm): Reference 'C1'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(62.0000 mm, 33.5700 mm): Reference 'R31'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 28.5700 mm): Reference 'D2'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(39.5000 mm, 13.3500 mm): Reference 'R20'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(18.5700 mm, 31.0000 mm): Reference 'C6'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(50.2500 mm, 21.0000 mm): Reference 'R29'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(62.0000 mm, 31.5700 mm): Reference 'R30'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(85.3500 mm, 42.0000 mm): Reference 'R35'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(52.0000 mm, 22.6000 mm): Reference 'Q7'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(81.0700 mm, 40.4100 mm): Reference 'R33'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(17.0000 mm, 31.5700 mm): Reference 'R9'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(76.7500 mm, 27.0000 mm): Reference 'SW5'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(31.6400 mm, 13.2300 mm): Reference 'Q4'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(20.0000 mm, 36.5700 mm): Reference 'C3'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(41.0000 mm, 30.0000 mm): Reference 'D13'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 35.6000 mm): Reference 'U1'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(37.5700 mm, 32.0000 mm): Reference 'R5'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(8.6000 mm, 31.0000 mm): Reference 'U3'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(24.3200 mm, 28.4300 mm): Reference 'C16'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(89.0000 mm, 16.0700 mm): Reference 'R11'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(43.5000 mm, 33.0700 mm): Reference 'R1'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(69.5700 mm, 8.0000 mm): Reference 'C12'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(22.0000 mm, 38.6000 mm): Reference 'U2'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(66.0000 mm, 15.0000 mm): Reference 'U11'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(26.0000 mm, 6.5700 mm): Reference 'R14'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(63.5700 mm, 35.0800 mm): Reference 'Q8'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(28.5700 mm, 22.0000 mm): Reference 'C15'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(54.8500 mm, 7.0000 mm): Reference 'R17'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(63.1400 mm, 38.5100 mm): Reference 'D12'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(23.0000 mm, 26.5700 mm): Reference 'C17'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(16.5700 mm, 41.0000 mm): Reference 'R7'"
+   ]
+  },
+  {
+   "type": "silk_over_copper",
+   "description": "Silkscreen clipped by solder mask",
+   "severity": "warning",
+   "items": [
+    "@(39.2500 mm, 28.1400 mm): Reference 'D3'"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'LED_THT'.",
+   "severity": "warning",
+   "items": [
+    "@(55.0000 mm, 2.6000 mm): Footprint D5"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_PinHeader_2.54mm'.",
+   "severity": "warning",
+   "items": [
+    "@(64.0000 mm, 2.6000 mm): Footprint U9"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(23.0000 mm, 24.0000 mm): Footprint R25"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(73.0000 mm, 20.0000 mm): Footprint SW2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(20.0000 mm, 36.0000 mm): Footprint R6"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(35.6400 mm, 15.6300 mm): Footprint Q5"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(91.0000 mm, 15.0000 mm): Footprint C9"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(64.0000 mm, 9.0000 mm): Footprint R15"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(53.0000 mm, 7.0000 mm): Footprint R16"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(27.0000 mm, 25.0000 mm): Footprint D8"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_USB'.",
+   "severity": "warning",
+   "items": [
+    "@(47.0000 mm, 41.3500 mm): Footprint J1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(47.0000 mm, 33.0000 mm): Footprint U5"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(37.7400 mm, 24.5200 mm): Footprint R22"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(16.0000 mm, 12.0000 mm): Footprint C11"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(23.0000 mm, 26.0000 mm): Footprint R26"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library ''.",
+   "severity": "warning",
+   "items": [
+    "@(74.0000 mm, 3.5000 mm): Footprint H2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(73.0000 mm, 34.0000 mm): Footprint SW3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(78.0000 mm, 39.5000 mm): Footprint R32"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(87.8000 mm, 42.5900 mm): Footprint R36"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(39.7500 mm, 27.0000 mm): Footprint Q6"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(17.0000 mm, 31.0000 mm): Footprint R10"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Diode_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(25.2500 mm, 40.0000 mm): Footprint D10"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Diode_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(37.0000 mm, 21.0000 mm): Footprint D7"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(59.5000 mm, 8.1300 mm): Footprint Q3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(93.0000 mm, 17.5000 mm): Footprint C8"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 24.0000 mm): Footprint R23"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 32.0000 mm): Footprint R4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(80.0000 mm, 9.0000 mm): Footprint R12"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(37.7500 mm, 39.0000 mm): Footprint C1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'LED_THT'.",
+   "severity": "warning",
+   "items": [
+    "@(60.5000 mm, 2.6000 mm): Footprint D6"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library ''.",
+   "severity": "warning",
+   "items": [
+    "@(91.5000 mm, 41.5000 mm): Footprint H4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(36.7800 mm, 27.7400 mm): Footprint R21"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(13.8400 mm, 33.9700 mm): Footprint R27"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_PinHeader_2.54mm'.",
+   "severity": "warning",
+   "items": [
+    "@(57.0000 mm, 29.0000 mm): Footprint M1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(84.5000 mm, 38.0000 mm): Footprint SW7"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(62.0000 mm, 35.0000 mm): Footprint R31"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(84.7000 mm, 41.8000 mm): Footprint R34"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'LED_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(36.0000 mm, 30.0000 mm): Footprint D2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(39.5000 mm, 15.0000 mm): Footprint R20"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(20.0000 mm, 31.0000 mm): Footprint C6"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(50.2500 mm, 22.4300 mm): Footprint R29"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(62.0000 mm, 33.0000 mm): Footprint R30"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_SO'.",
+   "severity": "warning",
+   "items": [
+    "@(25.3900 mm, 35.4300 mm): Footprint Q1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(85.3500 mm, 43.4300 mm): Footprint R35"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(52.0000 mm, 25.0000 mm): Footprint Q7"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(42.0000 mm, 18.0000 mm): Footprint C13"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(81.0700 mm, 41.8400 mm): Footprint R33"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(4.5000 mm, 12.5000 mm): Footprint SW8"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(26.0000 mm, 6.0000 mm): Footprint R13"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(50.0000 mm, 20.0000 mm): Footprint R28"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_PinSocket_2.54mm'.",
+   "severity": "warning",
+   "items": [
+    "@(16.0000 mm, 2.6000 mm): Footprint U8"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 33.0000 mm): Footprint SW1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(65.5000 mm, 27.0000 mm): Footprint SW4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(17.0000 mm, 33.0000 mm): Footprint R9"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(12.8800 mm, 27.7800 mm): Footprint C5"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(80.5000 mm, 27.0000 mm): Footprint SW5"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(31.6400 mm, 15.6300 mm): Footprint Q4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(16.0000 mm, 9.0000 mm): Footprint C10"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(66.0000 mm, 14.0000 mm): Footprint C18"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(50.5000 mm, 34.5000 mm): Footprint R2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(20.0000 mm, 38.0000 mm): Footprint C3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Diode_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(43.5000 mm, 30.0000 mm): Footprint D13"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_SO'.",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 39.0000 mm): Footprint U1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(39.0000 mm, 32.0000 mm): Footprint R5"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(11.0000 mm, 31.0000 mm): Footprint U3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(25.7500 mm, 28.4300 mm): Footprint C16"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 22.0000 mm): Footprint C14"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(68.0000 mm, 8.0000 mm): Footprint R18"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(89.0000 mm, 17.5000 mm): Footprint R11"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_SO'.",
+   "severity": "warning",
+   "items": [
+    "@(30.2600 mm, 29.4800 mm): Footprint U10"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(43.5000 mm, 34.5000 mm): Footprint R1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(57.0000 mm, 36.5000 mm): Footprint Q2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(71.0000 mm, 8.0000 mm): Footprint C12"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(22.0000 mm, 41.0000 mm): Footprint U2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'LED_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(66.0000 mm, 17.0000 mm): Footprint U11"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Diode_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(42.0000 mm, 23.0000 mm): Footprint D9"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(26.0000 mm, 8.0000 mm): Footprint R14"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(28.0000 mm, 15.0000 mm): Footprint R19"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(27.0000 mm, 22.0000 mm): Footprint R24"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Package_TO_SOT_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(63.5700 mm, 37.4800 mm): Footprint Q8"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(30.0000 mm, 22.0000 mm): Footprint C15"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(54.0000 mm, 34.0000 mm): Footprint R8"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(78.0000 mm, 42.5000 mm): Footprint C19"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Buzzer_Beeper'.",
+   "severity": "warning",
+   "items": [
+    "@(56.0000 mm, 15.0000 mm): Footprint BZ1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(56.5000 mm, 7.0000 mm): Footprint R17"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(28.2500 mm, 39.4300 mm): Footprint C2"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library ''.",
+   "severity": "warning",
+   "items": [
+    "@(3.5000 mm, 41.5000 mm): Footprint H3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'custom'.",
+   "severity": "warning",
+   "items": [
+    "@(12.0000 mm, 39.8000 mm): Footprint J6"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Diode_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(55.2500 mm, 23.0000 mm): Footprint D11"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Diode_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(57.0000 mm, 41.0000 mm): Footprint D4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Button_Switch_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(73.0000 mm, 27.0000 mm): Footprint SW6"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(33.0000 mm, 35.0000 mm): Footprint R3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library ''.",
+   "severity": "warning",
+   "items": [
+    "@(3.5000 mm, 3.5000 mm): Footprint H1"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(5.8100 mm, 26.7900 mm): Footprint C4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(86.5000 mm, 17.5000 mm): Footprint C7"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Diode_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(63.1400 mm, 40.5100 mm): Footprint D12"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Capacitor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(23.0000 mm, 28.0000 mm): Footprint C17"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Resistor_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(18.0000 mm, 41.0000 mm): Footprint R7"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'LED_SMD'.",
+   "severity": "warning",
+   "items": [
+    "@(39.2500 mm, 29.5700 mm): Footprint D3"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'custom'.",
+   "severity": "warning",
+   "items": [
+    "@(88.5000 mm, 11.5000 mm): Footprint U4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_PinSocket_2.54mm'.",
+   "severity": "warning",
+   "items": [
+    "@(13.0000 mm, 12.5000 mm): Footprint U6"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_PinSocket_2.54mm'.",
+   "severity": "warning",
+   "items": [
+    "@(8.0000 mm, 31.0000 mm): Footprint U7"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_PinHeader_2.54mm'.",
+   "severity": "warning",
+   "items": [
+    "@(46.0000 mm, 22.0000 mm): Footprint J5"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_JST'.",
+   "severity": "warning",
+   "items": [
+    "@(24.0000 mm, 38.0000 mm): Footprint J4"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_Card'.",
+   "severity": "warning",
+   "items": [
+    "@(88.5000 mm, 31.0000 mm): Footprint J7"
+   ]
+  },
+  {
+   "type": "lib_footprint_issues",
+   "description": "The current configuration does not include the library 'Connector_PinSocket_2.54mm'.",
+   "severity": "warning",
+   "items": [
+    "@(31.0000 mm, 12.6000 mm): Footprint J3"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(55.2900 mm, 1.3900 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(52.1700 mm, 1.3900 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(92.0000 mm, 45.0000 mm): Line on Edge.Cuts",
+    "@(42.3000 mm, 43.3500 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(92.0000 mm, 45.0000 mm): Line on Edge.Cuts",
+    "@(51.7000 mm, 43.3500 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(60.7900 mm, 1.3900 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(57.6700 mm, 1.3900 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(0.0000 mm, 42.0000 mm): Line on Edge.Cuts",
+    "@(1.2700 mm, 31.6000 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(0.0000 mm, 42.0000 mm): Line on Edge.Cuts",
+    "@(-0.0200 mm, 31.6000 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(0.0000 mm, 42.0000 mm): Line on Edge.Cuts",
+    "@(-0.0200 mm, 32.9000 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(0.0000 mm, 42.0000 mm): Line on Edge.Cuts",
+    "@(-0.0200 mm, 32.9000 mm): Line on F.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(95.0000 mm, 3.0000 mm): Line on Edge.Cuts",
+    "@(-9.2000 mm, 6.0250 mm): Polygon on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(50.1100 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(47.5100 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(44.9700 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(42.4300 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(39.8900 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(37.3500 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(34.8100 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(32.2700 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(32.1519 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(32.0338 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.9157 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.7976 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.6795 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.5614 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.4433 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.3252 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.2071 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(31.0890 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.9709 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.8529 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.7348 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.6167 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.4986 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.3805 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.2624 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.1443 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(30.0262 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(29.9081 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(29.7900 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(29.6700 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  },
+  {
+   "type": "silk_edge_clearance",
+   "description": "Silkscreen clipped by board edge",
+   "severity": "warning",
+   "items": [
+    "@(3.0000 mm, 0.0000 mm): Line on Edge.Cuts",
+    "@(29.6700 mm, -0.0300 mm): Line on B.Silkscreen"
+   ]
+  }
+ ],
+ "unconnected_items": [
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(89.8250 mm, 17.5000 mm): Pad 2 [EN] of R11 on F.Cu",
+    "@(86.5000 mm, 18.2750 mm): Pad 1 [EN] of C7 on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu",
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on B.Cu",
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on B.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu",
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu",
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu",
+    "@(-0.0500 mm, -0.0500 mm): Zone [GND] on F.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(46.2400 mm, 10.0600 mm): PTH pad 14 [ONEWIRE] of J3",
+    "@(76.0000 mm, 8.3250 mm): Pad 23 [ONEWIRE] of U4 on B.Cu"
+   ]
+  },
+  {
+   "type": "unconnected_items",
+   "description": "Missing connection between items",
+   "severity": "error",
+   "items": [
+    "@(35.4750 mm, 37.0950 mm): Pad 8 [VBUS] of U1 on F.Cu",
+    "@(30.5250 mm, 40.9050 mm): Pad 4 [VBUS] of U1 on F.Cu"
+   ]
+  }
+ ]
+}

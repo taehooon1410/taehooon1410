@@ -1,0 +1,67 @@
+{
+ "default_width": 0.2,
+ "widths": {
+  "VBAT": 0.5,
+  "+3V3_ETH": 0.3,
+  "GND": 0.3,
+  "TAP_A+": 0.25,
+  "TAP_A-": 0.25,
+  "TAP_B+": 0.25,
+  "TAP_B-": 0.25
+ },
+ "order": [
+  "TAP_A+",
+  "TAP_A-",
+  "TAP_B+",
+  "TAP_B-",
+  "RXA+",
+  "RXA-",
+  "RXB+",
+  "RXB-",
+  "RXA_CT",
+  "RXB_CT",
+  "U1_XI",
+  "U1_XO",
+  "U2_XI",
+  "U2_XO",
+  "U1_TOCAP",
+  "U2_TOCAP",
+  "U1_1V2",
+  "U2_1V2",
+  "U1_EXRES",
+  "U2_EXRES",
+  "SPI_SCK",
+  "SPI_MOSI",
+  "SPI_MISO",
+  "EXP_CS",
+  "ONEWIRE",
+  "ETH_RST",
+  "EXP_INT",
+  "+3V3_ETH"
+ ],
+ "last": [],
+ "rip_limit": 5,
+ "fanout": [
+  "GND"
+ ],
+ "max_victims": 12,
+ "incremental_order": [
+  "ETH_RST",
+  "RXA-",
+  "RXB+",
+  "RXB-",
+  "SPI_MISO",
+  "U1_1V2",
+  "U1_EXRES",
+  "GND"
+ ],
+ "rip_first": [],
+ "skip": [
+  "GND"
+ ],
+ "fanout_pads": [
+  "C17.2",
+  "U1.14",
+  "U1.16"
+ ]
+}

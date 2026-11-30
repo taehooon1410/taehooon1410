@@ -1,0 +1,70 @@
+{
+ "default_width": 0.2,
+ "widths": {
+  "VSYS": 0.8,
+  "VBAT": 0.8,
+  "VBUS": 0.8,
+  "BAT_N": 0.8,
+  "VSYS_SW": 0.6,
+  "FS_D": 0.6,
+  "+3V3": 0.5,
+  "GND": 0.4,
+  "VBUS_5V": 0.5,
+  "IR_K": 0.5,
+  "IR_A1": 0.5,
+  "IR_A2": 0.5,
+  "BZ_K": 0.5,
+  "VB_K": 0.5,
+  "RF_E": 0.5,
+  "RF_R": 0.5,
+  "COIL_HI": 0.4,
+  "USB_DP": 0.2,
+  "USB_DN": 0.2
+ },
+ "clearance": {
+  "COIL_HI": 0.5
+ },
+ "order": [
+  "USB_DP",
+  "USB_DN",
+  "CC1",
+  "CC2",
+  "COIL_HI",
+  "RF_R",
+  "RF_E",
+  "BAT_N",
+  "FS_D",
+  "VBAT",
+  "VBUS",
+  "VSYS",
+  "VSYS_SW",
+  "EN",
+  "SPI_SCK",
+  "SPI_MOSI",
+  "SPI_MISO",
+  "CC_CS",
+  "CC_GDO0"
+ ],
+ "last": [
+  "+3V3"
+ ],
+ "fanout": [
+  "GND"
+ ],
+ "max_victims": 12,
+ "rip_limit": 5,
+ "incremental_order": [
+  "EN",
+  "SD_CLK",
+  "SD_DAT1",
+  "GND"
+ ],
+ "rip_first": [],
+ "skip": [
+  "GND"
+ ],
+ "fanout_pads": [
+  "C1.2",
+  "J7.6"
+ ]
+}

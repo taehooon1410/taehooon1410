@@ -1,0 +1,5 @@
+Comment,Designator,Footprint,LCSC,Qty
+RJ45 non-magnetic,"J1,J2",RJ45_Amphenol_54602-x08_Horizontal,C2847314,2
+to main J3,P1,PinHeader_2x08_P2.54mm_Horizontal,,1
+HX1198FNL,"T1,T2",Pulse_HX1198FNL,,2
+W5500,"U1,U2",LQFP-48_7x7mm_P0.5mm,C32843,2
