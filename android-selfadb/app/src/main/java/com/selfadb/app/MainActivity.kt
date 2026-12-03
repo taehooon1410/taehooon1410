@@ -164,6 +164,11 @@ class MainActivity : Activity() {
     /** 수동 입력 / 빠른 버튼 공통 경로. 대상 기기는 연결 포트로 고정된다. */
     private fun runLine(line: String) {
         val port = currentConnectPort() ?: return
+        val tokens = AdbRunner.tokenize(line).let { if (it.firstOrNull() == "adb") it.drop(1) else it }
+        if (tokens.firstOrNull() == "bugreport") {
+            runBugreport(AdbRunner.target(port), tokens.getOrNull(1))
+            return
+        }
         val args = AdbRunner.buildArgs(line, AdbRunner.target(port))
         if (args == null) {
             toast("명령을 입력하세요")
@@ -178,6 +183,30 @@ class MainActivity : Activity() {
                 .show()
         } else {
             execute(args)
+        }
+    }
+
+    /**
+     * `adb bugreport x.zip` 를 그대로 돌리면 앱 전용 폴더(files/)에 저장돼 사용자가 못 꺼내고,
+     * 수 분 걸려서 기본 시간 제한에도 걸린다. 그래서 기기 쪽에서 `bugreportz` 로 만든 뒤
+     * shell 권한으로 /sdcard/Download 에 복사한다.
+     */
+    private fun runBugreport(target: String, requested: String?) {
+        var name = requested?.substringAfterLast('/')?.takeIf { it.isNotBlank() }
+            ?: "bugreport-${java.text.SimpleDateFormat("yyyyMMdd-HHmmss", java.util.Locale.US).format(java.util.Date())}.zip"
+        if (!name.endsWith(".zip")) name += ".zip"
+        val dest = "/sdcard/Download/$name"
+        appendOutput("\n$ adb bugreport → $dest\n(생성에 1~5분 걸립니다. 기다려 주세요)\n")
+        worker.execute {
+            val gen = AdbRunner.run(this, listOf("-s", target, "shell", "bugreportz"), timeoutMs = 15 * 60_000L)
+            val path = Regex("OK:(\\S+)").find(gen)?.groupValues?.get(1)
+            val result = if (path == null) {
+                gen + "[실패] 버그리포트 경로를 받지 못했습니다.\n"
+            } else {
+                val cp = AdbRunner.run(this, listOf("-s", target, "shell", "cp", path, dest))
+                gen + (if (cp.startsWith("(출력 없음, exit=0")) "" else cp) + "저장 위치: $dest  (내 파일 > 다운로드)\n"
+            }
+            ui.post { appendOutput(result) }
         }
     }
 
