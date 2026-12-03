@@ -25,17 +25,17 @@
 ```
 결과: `app/build/outputs/apk/debug/app-debug.apk`
 
-## adb 바이너리 (필수, 저장소에는 포함되지 않음)
-앱은 `libadb.so` 를 실행 파일로 쓴다. 다음 위치에 **arm64-v8a용 adb** 를 넣어야 실제로 동작한다.
+## adb 바이너리 (포함됨)
+`app/src/main/jniLibs/arm64-v8a/` 에 Termux `android-tools` 패키지의 arm64 adb(`libadb.so`)와
+의존 라이브러리(`libtx_*.so`: abseil, protobuf, brotli, zstd, lz4, zlib, fmt, libc++)가 들어 있다.
 
-```
-app/src/main/jniLibs/arm64-v8a/libadb.so
-```
-
-- 바이너리가 없으면 앱이 경로와 함께 안내 문구를 출력한다.
-- 구하는 방법 예: Android NDK로 AOSP `adb` 를 aarch64-linux-android 용으로 빌드하거나,
-  Termux의 `android-tools` 패키지에서 arm64 adb를 꺼내 쓴다. (라이선스는 AOSP Apache 2.0)
-- 파일 이름이 `libadb.so` 여야 한다 (Android가 nativeLibraryDir 에 풀어 주는 파일만 exec 가능).
+- 다시 만들 때: `python3 tools/bundle_adb.py <작업폴더> app/src/main/jniLibs/arm64-v8a`
+  (작업폴더에 Termux `Packages` 인덱스가 있어야 함, `patchelf` 필요)
+- 스크립트가 라이브러리 이름을 `libtx_*.so` 로 바꾸고 RUNPATH 를 지운다.
+  앱은 실행 시 `LD_LIBRARY_PATH=nativeLibraryDir` 를 넘긴다.
+- 라이선스: adb(AOSP, Apache-2.0), abseil(Apache-2.0), protobuf(BSD-3), brotli/zstd/lz4/fmt(MIT/BSD),
+  zlib(zlib), libc++(Apache-2.0 with LLVM exception).
+- arm64 기기 전용이다.
 
 ## 알려진 제한
 - 앱이 죽으면 adb 서버도 같이 죽을 수 있다. 다시 열고 '연결'을 누르면 된다.

@@ -100,6 +100,8 @@ object AdbRunner {
             pb.environment().apply {
                 put("HOME", ctx.filesDir.absolutePath)
                 put("TMPDIR", ctx.cacheDir.absolutePath)
+                // 함께 묶인 libtx_*.so 를 찾도록 (RUNPATH 는 제거해 둠)
+                put("LD_LIBRARY_PATH", ctx.applicationInfo.nativeLibraryDir)
             }
             pb.directory(ctx.filesDir)
 
