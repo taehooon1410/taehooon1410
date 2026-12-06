@@ -3,6 +3,9 @@ package com.selfadb.app
 import android.app.Activity
 import android.app.AlertDialog
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.provider.OpenableColumns
 import android.graphics.Typeface
 import android.os.Bundle
 import android.os.Handler
@@ -27,6 +30,10 @@ class MainActivity : Activity() {
         private const val K_CONNECT_PORT = "connect_port"
         private const val K_QUICK = "quick_buttons"
         private const val MAX_OUTPUT_CHARS = 20_000
+        private const val REQ_PICK_APK = 1001
+        private const val LONG_TIMEOUT_MS = 10 * 60_000L
+        /** 오래 걸리는 명령 (설치/파일 전송) */
+        private val LONG_COMMANDS = setOf("install", "install-multiple", "push", "pull", "sideload", "backup", "restore")
 
         /** 되돌릴 수 없을 수 있는 명령 → 실행 전 확인 */
         private val DANGER = Regex("(^|\\s)(rm|reboot|dd|mkfs|format|wipe|factory|uninstall|shutdown)(\\s|$)|pm\\s+clear")
@@ -136,6 +143,7 @@ class MainActivity : Activity() {
                 val line = manualEt.text.toString()
                 runLine(line)
             },
+            button("APK 선택") { pickApk() },
         ))
 
         // ── 출력 ─────────────────────────────────────────
@@ -158,6 +166,65 @@ class MainActivity : Activity() {
                 "    ${AdbRunner.binary(this).absolutePath}\n" +
                 "    app/src/main/jniLibs/arm64-v8a/libadb.so 를 넣고 빌드하세요.\n")
         }
+    }
+
+    // ── APK 선택 → install 명령 입력 ─────────────────
+
+    private fun pickApk() {
+        val intent = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
+            type = "application/vnd.android.package-archive"
+            // 일부 파일 앱은 apk 에 MIME 을 안 붙이므로 전체도 허용
+            putExtra(Intent.EXTRA_MIME_TYPES, arrayOf("application/vnd.android.package-archive", "application/octet-stream", "*/*"))
+        }
+        try {
+            @Suppress("DEPRECATION")
+            startActivityForResult(intent, REQ_PICK_APK)
+        } catch (e: Exception) {
+            toast("파일 선택기를 열 수 없습니다: ${e.message}")
+        }
+    }
+
+    @Deprecated("Activity API")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        @Suppress("DEPRECATION")
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode != REQ_PICK_APK || resultCode != RESULT_OK) return
+        val uri = data?.data ?: return
+        appendOutput("\n[APK 복사 중...]\n")
+        worker.execute {
+            val msg = try {
+                val file = copyApkToCache(uri)
+                ui.post {
+                    // adb 클라이언트(앱 권한)가 읽을 수 있는 경로로 복사한 뒤 명령칸에 채워 준다
+                    manualEt.setText("install -r \"${file.absolutePath}\"")
+                    manualEt.setSelection(manualEt.text.length)
+                    toast("명령칸에 입력됨. 옵션 수정 후 '실행'")
+                }
+                "[APK 준비됨] ${file.name} (${file.length() / 1024} KB)\n" +
+                    "  옵션 예: -r 덮어쓰기, -d 다운그레이드, -g 권한 모두 허용, -t 테스트 APK\n"
+            } catch (e: Exception) {
+                "[APK 복사 실패] ${e.message}\n"
+            }
+            ui.post { appendOutput(msg) }
+        }
+    }
+
+    private fun copyApkToCache(uri: Uri): java.io.File {
+        var name = "selected.apk"
+        contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+            if (c.moveToFirst()) c.getString(0)?.let { name = it }
+        }
+        name = name.replace(Regex("[^A-Za-z0-9._-]"), "_")
+        if (!name.endsWith(".apk", ignoreCase = true)) name += ".apk"
+        val dir = java.io.File(cacheDir, "apk").apply { mkdirs() }
+        dir.listFiles()?.forEach { it.delete() }   // 이전에 고른 APK 정리
+        val out = java.io.File(dir, name)
+        contentResolver.openInputStream(uri).use { input ->
+            requireNotNull(input) { "파일을 열 수 없습니다" }
+            out.outputStream().use { input.copyTo(it) }
+        }
+        return out
     }
 
     override fun onDestroy() {
@@ -237,7 +304,8 @@ class MainActivity : Activity() {
     private fun execute(args: List<String>, shown: String = args.joinToString(" ")) {
         appendOutput("\n$ adb $shown\n")
         worker.execute {
-            val result = AdbRunner.run(this, args)
+            val timeout = if (args.any { it in LONG_COMMANDS }) LONG_TIMEOUT_MS else 60_000L
+            val result = AdbRunner.run(this, args, timeout)
             ui.post { appendOutput(result) }
         }
     }
