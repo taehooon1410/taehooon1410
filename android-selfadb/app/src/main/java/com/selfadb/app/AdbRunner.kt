@@ -8,7 +8,7 @@ import java.io.File
  *
  * - 바이너리는 jniLibs/arm64-v8a/libadb.so 로 APK 에 들어간다 (nativeLibraryDir 에서 실행).
  * - HOME 을 filesDir 로 돌려서 adb 키(~/.android/adbkey)가 앱 전용 폴더에 생기게 한다.
- * - 무선 디버깅 주소는 항상 127.0.0.1:<포트> 로 쓴다 (셀프 연결).
+ * - 무선 디버깅 주소는 기본 127.0.0.1:<포트> (셀프 연결), 앱에서 IP 변경 가능.
  */
 object AdbRunner {
 
@@ -33,8 +33,15 @@ object AdbRunner {
 
     fun isInstalled(ctx: Context): Boolean = binary(ctx).let { it.exists() && it.canExecute() }
 
-    /** "127.0.0.1:포트" 형태의 대상 문자열 */
-    fun target(port: Int): String = "127.0.0.1:$port"
+    const val DEFAULT_HOST = "127.0.0.1"
+
+    /** "호스트:포트" 형태의 대상 문자열 (IPv6 는 [..] 로 감싼다) */
+    fun target(host: String, port: Int): String =
+        if (host.contains(':') && !host.startsWith("[")) "[$host]:$port" else "$host:$port"
+
+    /** IPv4, 호스트명, IPv6 정도만 허용 (공백/슬래시 등 제외) */
+    fun isValidHost(host: String): Boolean =
+        host.isNotEmpty() && Regex("^[A-Za-z0-9.\\-:\\[\\]%]+$").matches(host)
 
     /**
      * 사용자 입력 한 줄을 adb 인자 목록으로 바꾼다.

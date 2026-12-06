@@ -23,6 +23,7 @@ class MainActivity : Activity() {
 
     companion object {
         private const val PREFS = "selfadb"
+        private const val K_HOST = "host"
         private const val K_CONNECT_PORT = "connect_port"
         private const val K_QUICK = "quick_buttons"
         private const val MAX_OUTPUT_CHARS = 20_000
@@ -42,6 +43,7 @@ class MainActivity : Activity() {
     private val worker: ExecutorService = Executors.newSingleThreadExecutor()
     private val ui = Handler(Looper.getMainLooper())
 
+    private lateinit var hostEt: EditText
     private lateinit var connectPortEt: EditText
     private lateinit var pairPortEt: EditText
     private lateinit var pairCodeEt: EditText
@@ -62,25 +64,34 @@ class MainActivity : Activity() {
         setContentView(scroll)
 
         // ── 연결 ─────────────────────────────────────────
-        col.addView(section("1. 무선 디버깅 연결 (127.0.0.1)"))
+        col.addView(section("1. 무선 디버깅 연결"))
+        hostEt = EditText(this).apply {
+            hint = "IP 주소 (기본 127.0.0.1)"
+            setText(prefs.getString(K_HOST, AdbRunner.DEFAULT_HOST) ?: AdbRunner.DEFAULT_HOST)
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_URI
+            setSingleLine(true)
+        }
+        col.addView(hostEt)
         connectPortEt = numberField("연결 포트 (무선 디버깅 화면의 IP 주소 및 포트)",
             prefs.getString(K_CONNECT_PORT, "") ?: "")
         col.addView(connectPortEt)
         col.addView(row(
-            button("포트 저장") {
-                val p = parsePort(connectPortEt.text.toString())
-                if (p == null) toast("포트는 1~65535 숫자로 입력하세요") else {
-                    prefs.edit().putString(K_CONNECT_PORT, p.toString()).apply()
-                    toast("저장됨: ${AdbRunner.target(p)}")
-                }
+            button("저장") {
+                val h = currentHost() ?: return@button
+                val p = currentConnectPort() ?: return@button
+                prefs.edit().putString(K_HOST, h).putString(K_CONNECT_PORT, p.toString()).apply()
+                toast("저장됨: ${AdbRunner.target(h, p)}")
             },
             button("연결") {
-                val p = currentConnectPort() ?: return@button
-                execute(listOf("connect", AdbRunner.target(p)))
+                val t = currentTarget() ?: return@button
+                execute(listOf("connect", t))
             },
             button("연결 해제") {
                 execute(listOf("disconnect"))
             },
+        ))
+        col.addView(row(
+            button("IP 기본값(127.0.0.1)") { hostEt.setText(AdbRunner.DEFAULT_HOST) },
         ))
 
         col.addView(section("2. 페어링 (최초 1회, 무선 디버깅 '페어링 코드로 기기 페어링')"))
@@ -90,13 +101,14 @@ class MainActivity : Activity() {
         col.addView(pairCodeEt)
         col.addView(row(
             button("페어링") {
+                val host = currentHost() ?: return@button
                 val port = parsePort(pairPortEt.text.toString())
                 val code = pairCodeEt.text.toString().trim()
                 if (port == null || code.isEmpty()) {
                     toast("페어링 포트와 코드를 입력하세요")
                 } else {
                     // 코드는 로그에 그대로 남기지 않는다
-                    execute(listOf("pair", AdbRunner.target(port), code), shown = "pair ${AdbRunner.target(port)} ******")
+                    execute(listOf("pair", AdbRunner.target(host, port), code), shown = "pair ${AdbRunner.target(host, port)} ******")
                 }
             },
         ))
@@ -155,21 +167,33 @@ class MainActivity : Activity() {
 
     // ── 실행 파이프라인 ───────────────────────────────
 
+    private fun currentHost(): String? {
+        val h = hostEt.text.toString().trim()
+        if (!AdbRunner.isValidHost(h)) { toast("IP 주소를 확인하세요 (예: 127.0.0.1)"); return null }
+        return h
+    }
+
+    private fun currentTarget(): String? {
+        val h = currentHost() ?: return null
+        val p = currentConnectPort() ?: return null
+        return AdbRunner.target(h, p)
+    }
+
     private fun currentConnectPort(): Int? {
         val p = parsePort(connectPortEt.text.toString())
         if (p == null) toast("연결 포트를 1~65535 숫자로 입력하세요")
         return p
     }
 
-    /** 수동 입력 / 빠른 버튼 공통 경로. 대상 기기는 연결 포트로 고정된다. */
+    /** 수동 입력 / 빠른 버튼 공통 경로. 대상 기기는 IP:연결 포트로 고정된다. */
     private fun runLine(line: String) {
-        val port = currentConnectPort() ?: return
+        val target = currentTarget() ?: return
         val tokens = AdbRunner.tokenize(line).let { if (it.firstOrNull() == "adb") it.drop(1) else it }
         if (tokens.firstOrNull() == "bugreport") {
-            runBugreport(AdbRunner.target(port), tokens.getOrNull(1))
+            runBugreport(target, tokens.getOrNull(1))
             return
         }
-        val args = AdbRunner.buildArgs(line, AdbRunner.target(port))
+        val args = AdbRunner.buildArgs(line, target)
         if (args == null) {
             toast("명령을 입력하세요")
             return
