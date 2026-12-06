@@ -173,9 +173,9 @@ class MainActivity : Activity() {
     private fun pickApk() {
         val intent = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
             addCategory(Intent.CATEGORY_OPENABLE)
-            type = "application/vnd.android.package-archive"
-            // 일부 파일 앱은 apk 에 MIME 을 안 붙이므로 전체도 허용
-            putExtra(Intent.EXTRA_MIME_TYPES, arrayOf("application/vnd.android.package-archive", "application/octet-stream", "*/*"))
+            type = "*/*"
+            // 분할 APK(base + split_config...)는 여러 개를 한 번에 고른다
+            putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
         }
         try {
             @Suppress("DEPRECATION")
@@ -189,19 +189,31 @@ class MainActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         @Suppress("DEPRECATION")
         super.onActivityResult(requestCode, resultCode, data)
-        if (requestCode != REQ_PICK_APK || resultCode != RESULT_OK) return
-        val uri = data?.data ?: return
-        appendOutput("\n[APK 복사 중...]\n")
+        if (requestCode != REQ_PICK_APK || resultCode != RESULT_OK || data == null) return
+        val uris = mutableListOf<Uri>()
+        data.clipData?.let { clip -> for (i in 0 until clip.itemCount) uris += clip.getItemAt(i).uri }
+        if (uris.isEmpty()) data.data?.let { uris += it }
+        if (uris.isEmpty()) return
+
+        appendOutput("\n[APK ${uris.size}개 복사 중...]\n")
         worker.execute {
             val msg = try {
-                val file = copyApkToCache(uri)
+                val dir = java.io.File(cacheDir, "apk").apply { mkdirs() }
+                dir.listFiles()?.forEach { it.delete() }   // 이전에 고른 APK 정리
+                val files = uris.flatMap { copyToCache(it, dir) }.sortedBy { apkOrder(it.name) }
+                require(files.isNotEmpty()) { "APK 파일이 없습니다" }
+                val cmd = (if (files.size == 1) "install -r" else "install-multiple -r") +
+                    files.joinToString("") { " \"${it.absolutePath}\"" }
                 ui.post {
                     // adb 클라이언트(앱 권한)가 읽을 수 있는 경로로 복사한 뒤 명령칸에 채워 준다
-                    manualEt.setText("install -r \"${file.absolutePath}\"")
+                    manualEt.setText(cmd)
                     manualEt.setSelection(manualEt.text.length)
                     toast("명령칸에 입력됨. 옵션 수정 후 '실행'")
                 }
-                "[APK 준비됨] ${file.name} (${file.length() / 1024} KB)\n" +
+                "[APK 준비됨 ${files.size}개]\n" +
+                    files.joinToString("") { "  ${it.name} (${it.length() / 1024} KB)\n" } +
+                    (if (files.size > 1 && files.none { isBaseApk(it.name) })
+                        "  [주의] base APK가 안 보입니다. 분할 APK는 base.apk 와 함께 골라야 합니다.\n" else "") +
                     "  옵션 예: -r 덮어쓰기, -d 다운그레이드, -g 권한 모두 허용, -t 테스트 APK\n"
             } catch (e: Exception) {
                 "[APK 복사 실패] ${e.message}\n"
@@ -210,21 +222,49 @@ class MainActivity : Activity() {
         }
     }
 
-    private fun copyApkToCache(uri: Uri): java.io.File {
+    private fun isBaseApk(name: String) = !name.contains("split_", ignoreCase = true) && !name.startsWith("config.")
+
+    /** base 를 먼저, split 은 뒤로 */
+    private fun apkOrder(name: String) = if (isBaseApk(name)) 0 else 1
+
+    private fun displayName(uri: Uri): String {
         var name = "selected.apk"
         contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
             if (c.moveToFirst()) c.getString(0)?.let { name = it }
         }
-        name = name.replace(Regex("[^A-Za-z0-9._-]"), "_")
-        if (!name.endsWith(".apk", ignoreCase = true)) name += ".apk"
-        val dir = java.io.File(cacheDir, "apk").apply { mkdirs() }
-        dir.listFiles()?.forEach { it.delete() }   // 이전에 고른 APK 정리
-        val out = java.io.File(dir, name)
-        contentResolver.openInputStream(uri).use { input ->
-            requireNotNull(input) { "파일을 열 수 없습니다" }
-            out.outputStream().use { input.copyTo(it) }
+        return name.replace(Regex("[^A-Za-z0-9._-]"), "_")
+    }
+
+    private fun uniqueFile(dir: java.io.File, name: String): java.io.File {
+        var f = java.io.File(dir, name)
+        var i = 1
+        while (f.exists()) f = java.io.File(dir, name.removeSuffix(".apk") + "_${i++}.apk")
+        return f
+    }
+
+    /** .apk 는 그대로, .apks/.xapk/.zip 묶음은 안의 .apk 들을 꺼낸다 */
+    private fun copyToCache(uri: Uri, dir: java.io.File): List<java.io.File> {
+        val name = displayName(uri)
+        val lower = name.lowercase()
+        val input = requireNotNull(contentResolver.openInputStream(uri)) { "파일을 열 수 없습니다: $name" }
+        if (lower.endsWith(".apks") || lower.endsWith(".xapk") || lower.endsWith(".zip")) {
+            val out = mutableListOf<java.io.File>()
+            java.util.zip.ZipInputStream(input.buffered()).use { zip ->
+                while (true) {
+                    val e = zip.nextEntry ?: break
+                    val entry = e.name.substringAfterLast('/')
+                    if (!e.isDirectory && entry.endsWith(".apk", ignoreCase = true)) {
+                        val f = uniqueFile(dir, entry.replace(Regex("[^A-Za-z0-9._-]"), "_"))
+                        f.outputStream().use { zip.copyTo(it) }
+                        out += f
+                    }
+                }
+            }
+            return out
         }
-        return out
+        val f = uniqueFile(dir, if (lower.endsWith(".apk")) name else "$name.apk")
+        input.use { i -> f.outputStream().use { i.copyTo(it) } }
+        return listOf(f)
     }
 
     override fun onDestroy() {

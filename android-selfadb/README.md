@@ -9,7 +9,7 @@
 - **빠른 버튼**: 기본 5개 제공, '빠른 버튼 편집'에서 `라벨|명령` 형식으로 추가/수정.
 - **수동 명령**: `adb` 생략 가능. `rm -f /sdcard/a.txt` 처럼 입력하면 `adb shell rm ...` 으로 실행.
   `devices`, `logcat -d`, `reboot` 등 adb 최상위 명령은 그대로 실행.
-- **APK 선택**: 파일 선택기로 APK를 고르면 앱 캐시로 복사한 뒤 명령칸에 `install -r "경로"` 를 채워 준다. 옵션(-d, -g, -t 등) 수정 후 실행. 설치/전송 명령은 시간 제한 10분.
+- **APK 선택**: 파일 선택기로 APK를 하나 또는 여러 개(분할 APK: base + split_config...) 고르면 앱 캐시로 복사한 뒤 명령칸에 `install -r` 또는 `install-multiple -r` 을 채워 준다. `.apks`/`.xapk` 묶음은 안의 APK를 자동으로 꺼낸다. 설치/전송 명령은 시간 제한 10분.
 - `rm`, `reboot`, `dd`, `uninstall`, `pm clear` 등은 실행 전 확인창.
 
 ## 사용 순서
